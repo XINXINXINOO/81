@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>十个可视化图表展示</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #555;
+            margin-bottom: 20px;
+            font-size: 24px;
+            text-align: center;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .plot-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        h3 {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .plot-container {
+            text-align: center;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+        }
+        .description {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>十个可视化图表展示</h1>
+        
+        <h2>练习1-5</h2>
+        
+        <div class="plot-section">
+            <h3>1. 等高线图 (Contour Plot) - 气象气压分布</h3>
+            <div class="plot-container">
+                <img src="exercise1_contour.png" alt="等高线图 - 气象气压分布">
+            </div>
+            <div class="description">
+                <p>使用公式 Z = sin(x) + cos(y) 模拟气压值，绘制了某地区的气压分布图。</p>
+                <p>- 颜色填充：使用 coolwarm 色板表示冷暖气流</p>
+                <p>- 等高线：黑色线条标记不同气压值的轮廓</p>
+                <p>- 数值标记：在等高线上显示具体气压数值</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>2. 矢量场流线图 (Stream Plot) - 液体涡流模拟</h3>
+            <div class="plot-container">
+                <img src="exercise2_stream.png" alt="矢量场流线图 - 液体涡流模拟">
+            </div>
+            <div class="description">
+                <p>使用速度向量 u = -y, v = x 模拟液体在容器中的旋转流动（涡流）。</p>
+                <p>- 流线颜色：根据流速 (√(u² + v²)) 变化</p>
+                <p>- 标题："液体涡流模型"</p>
+                <p>- 坐标轴：设置为等比例以准确展示涡流形态</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>3. 棉棒图 (Stem Plot) - 股票收益率波动</h3>
+            <div class="plot-container">
+                <img src="exercise3_stem.png" alt="棉棒图 - 股票收益率波动">
+            </div>
+            <div class="description">
+                <p>分析某只股票在过去10天内相对于大盘的收益率波动情况。</p>
+                <p>- 基线：红色虚线表示零收益</p>
+                <p>- 标记点：使用正方形标记每天的收益率</p>
+                <p>- 网格线：辅助查看波动幅度</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>4. 哑铃图 (Dumbbell Chart) - 员工培训前后能力对比</h3>
+            <div class="plot-container">
+                <img src="exercise4_dumbbell.png" alt="哑铃图 - 员工培训前后能力对比">
+            </div>
+            <div class="description">
+                <p>展示5名员工参加技能培训前后的考核分数变化。</p>
+                <p>- 培训前：灰色点表示培训前分数</p>
+                <p>- 培训后：绿色点表示培训后分数</p>
+                <p>- 连接线：分数提升超过20分的员工使用红色连接线以示表扬</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>5. 甘特图 (Gantt Chart) - 新产品发布流程</h3>
+            <div class="plot-container">
+                <img src="exercise5_gantt.png" alt="甘特图 - 新产品发布流程">
+            </div>
+            <div class="description">
+                <p>展示新产品发布的各个阶段时间表。</p>
+                <p>- 任务：市场调研、产品设计、原型开发、内部测试、正式发布</p>
+                <p>- 横轴：项目天数</p>
+                <p>- 任务顺序：从上到下按流程顺序排列</p>
+            </div>
+        </div>
+        
+        <h2>练习6-10</h2>
+        
+        <div class="plot-section">
+            <h3>6. 人口金字塔 (Population Pyramid) - 某新兴城市人口结构</h3>
+            <div class="plot-container">
+                <img src="exercise6_population_pyramid.png" alt="人口金字塔">
+            </div>
+            <div class="description">
+                <p>某新兴科技城市人口结构，使用水平条形图展示不同年龄段的男女人口分布</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>7. 漏斗图 (Funnel Chart) - 销售销售漏斗</h3>
+            <div class="plot-container">
+                <img src="exercise7_funnel_chart.png" alt="漏斗图">
+            </div>
+            <div class="description">
+                <p>2023年第四季度销售转化漏斗，展示从潜在客户到赢单的转化过程</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>8. 桑基图 (Sankey Diagram) - 家庭月度收支流向</h3>
+            <div class="plot-container">
+                <img src="exercise8_sankey_diagram.png" alt="桑基图">
+            </div>
+            <div class="description">
+                <p>家庭月度收支流向图，展示收入来源和支出分配</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>9. 树状图 (Dendrogram) - 商品相似度聚类</h3>
+            <div class="plot-container">
+                <img src="exercise9_dendrogram.png" alt="树状图">
+            </div>
+            <div class="description">
+                <p>商品相似度聚类树状图，使用层次聚类算法展示商品之间的相似关系</p>
+            </div>
+        </div>
+        
+        <div class="plot-section">
+            <h3>10. 华夫饼图 (Waffle Chart) - 大学生课余时间分配</h3>
+            <div class="plot-container">
+                <img src="exercise10_waffle_chart.png" alt="华夫饼图">
+            </div>
+            <div class="description">
+                <p>大学生课余时间分配图，使用华夫饼图展示不同活动的时间占比</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
